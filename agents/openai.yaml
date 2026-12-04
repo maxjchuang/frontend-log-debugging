@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend Log Debugging"
+  short_description: "Collect browser logs to debug frontend UI issues"
+  default_prompt: "Use $frontend-log-debugging to instrument a frontend issue and collect browser logs for analysis."
